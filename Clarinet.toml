@@ -1,0 +1,13 @@
+[project]
+name = "dumcoin"
+authors = []
+description = "Dumcoin SIP-010-like fungible token implemented in Clarity"
+telemetry = false
+
+[contracts.dumcoin]
+path = "contracts/dumcoin.clar"
+depends_on = []
+
+[repl]
+costs_version = 2
+epoch = "2.5"
